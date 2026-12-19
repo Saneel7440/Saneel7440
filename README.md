@@ -1,143 +1,51 @@
-# 👋 Hi, I'm Saneel Godage
+![Saneel Godage • Data Engineering Command Center](assets/banner.svg)
 
-## 💻 ETL Automation Test Engineer | Data QA Engineer
+# Saneel Godage
 
-ETL Automation Test Engineer with **3.3 years of experience** in ETL testing, data validation, database testing, and automation. Skilled in Python, SQL, complex SQL queries, PySpark, Azure Data Factory, Azure Databricks, Snowflake, Selenium, Pytest, REST API testing, and CI/CD.
+**Data engineering · Pipeline validation · Cloud data quality**<br>
+Bengaluru, India · [Email me](mailto:saneelgodage0@gmail.com) · [Architecture](docs/architecture.md) · [Roadmap](docs/engineering-roadmap.md)
 
----
+I use Python, SQL and PySpark to answer a practical question about data pipelines. **Can we account for every record from source to target?** My background is in ETL automation at NMBR System, where I used reconciliation, transformation checks and pipeline logs to investigate discrepancies.
 
-## 🛠️ Skills
+## Selected work
 
-### Programming & Query Languages
-Python | SQL | Complex SQL Queries | PySpark | Shell Scripting
+### Repository analytics · In progress
 
-### ETL & Data Engineering
-ETL/ELT Testing | Data Pipeline Validation | Source-to-Target Validation | Data Reconciliation | Data Migration Testing | Data Quality Checks | Incremental Load Testing | CDC Validation
+[Python ingestion](scripts/metrics.py) → [SVG renderer](scripts/dashboard.py) → [Scheduled refresh](.github/workflows/dashboard.yml)
 
-### Cloud & Data Platforms
-Microsoft Azure | Azure Data Factory (ADF) | Azure Databricks | ADLS Gen2 | Azure Synapse Analytics | Snowflake | Delta Lake | Apache Spark
+The first snapshot is complete. The pipeline reads public GitHub metadata, removes forks and duplicate IDs, and renders the totals below. Scheduled publishing still needs its first hosted run.
 
-### Database Testing
-SQL Server | Snowflake | MySQL | Schema Validation | Row Count Validation | Duplicate Checks | Null Checks | Referential Integrity | Query Optimization
+![Public repository totals, distinct primary languages, stars and forks received](assets/engineering-dashboard.svg)
 
-### Automation & API Testing
-Python Automation | Pytest | Selenium WebDriver | REST API Testing | Postman | Requests | Regression Testing | Integration Testing
+Counts include this profile and exclude forked repositories. Languages count distinct primary languages reported by GitHub. [How the snapshot works](docs/architecture.md)
 
-### DevOps & Tools
-Git | Jenkins | Azure DevOps | CI/CD | Allure Reports | Jira | Linux
+### Pipeline validation · Completed checks
 
-### Data Formats
-CSV | JSON | XML | Parquet
+Two examples from my ETL automation work. These are experience summaries with no client code or datasets attached.
 
----
+- **Banking transactions** — Reconciled batch and incremental loads across staging and target tables. Used SQL joins and window functions to investigate mismatches, checked change data capture (CDC) and verified PySpark transformations in Databricks.
+- **Healthcare claims** — Checked patient and provider relationships, duplicates, missing values and masking. Validated historical changes in slowly changing dimensions (SCD Type 2) and automated regression checks with Python and Pytest.
 
-# 🚀 My Projects
+### Transaction lakehouse · Planned
 
-## 🏦 Banking Data Pipeline Testing & Automation
+I’m designing a lab to compare batch and streaming results for the same synthetic transactions. The key test is whether replaying a late correction changes a daily total exactly once.
 
-**Python | SQL | PySpark | Azure Data Factory | Azure Databricks | ADLS Gen2 | Snowflake | Pytest**
+![Batch and streaming inputs pass through bronze raw events, silver validated records and gold marts with quality checks and lineage](assets/data-pipeline.svg)
 
-ETL testing and automation for banking transaction pipelines, focusing on data accuracy, integrity, reconciliation, and reliable data movement across cloud data platforms.
+[Explore the design](docs/architecture.md) · [See the acceptance tests](docs/engineering-roadmap.md)
 
-### Key Features
+## Technology map
 
-- Validate source-to-target data across ETL pipeline stages.
-- Write complex SQL queries using joins, subqueries, aggregations, and window functions.
-- Perform row count, schema, null, duplicate, and business-rule validation.
-- Use Python scripts to automate data quality checks and reconciliation.
-- Validate batch and incremental loads, including CDC scenarios.
-- Verify transformations using PySpark and Databricks.
-- Reconcile data across source systems, staging tables, and target datasets.
-- Investigate data mismatches using SQL queries and pipeline logs.
-- Support regression testing and automated test execution using Pytest.
+![Technology groups by portfolio code, validation experience and learning goals](assets/technology-map.svg)
 
----
+**In this repository** — Python, Git and GitHub Actions for CI/CD.<br>
+**In validation work** — SQL, PySpark, Apache Spark, Azure Data Factory, Azure Databricks, ADLS Gen2, Delta Lake and Snowflake.<br>
+**Learning** — AWS, Kafka, Airflow, dbt and Docker for streaming, orchestration and reproducible deployments.
 
-## 🏥 Healthcare Data Quality & ETL Validation
+## Background
 
-**Python | SQL | PySpark | Azure Databricks | Snowflake | Pytest**
+**ETL Automation Test Engineer · NMBR System**<br>
+3.3 years in ETL testing, data validation and automation. Built reusable Python checks for SQL results and REST APIs, with Pytest regression tests and Allure reporting.
 
-Data quality testing for healthcare datasets involving patient, claims, insurance, and provider information.
-
-### Key Features
-
-- Validate completeness, consistency, and accuracy of healthcare data.
-- Perform source-to-target reconciliation using SQL.
-- Identify missing records, duplicates, invalid values, and data mismatches.
-- Validate schemas and data types across CSV, JSON, and XML datasets.
-- Test incremental loads and Slowly Changing Dimensions (SCD Type 1 and Type 2).
-- Automate repetitive validation checks using Python and Pytest.
-- Verify transformation logic and investigate ETL failures.
-- Support data privacy checks and masking validation for sensitive information.
-
----
-
-## 🤖 ETL Automation Testing Framework
-
-**Python | Pytest | Selenium | REST API | SQL | Allure | CI/CD**
-
-A reusable testing framework for automating data validation, API checks, and regression testing.
-
-### Key Features
-
-- Build reusable Python-based test utilities.
-- Automate data validation and reconciliation test cases.
-- Execute REST API tests and validate response data.
-- Verify backend database records using SQL.
-- Use parameterized and data-driven test cases.
-- Generate execution reports using Allure.
-- Integrate automated tests into CI/CD workflows.
-- Improve test coverage and reduce repetitive manual testing.
-
----
-
-# 💼 Experience
-
-## ETL Automation Test Engineer
-
-**NMBR System**
-
-**Experience: 3.3 Years**
-
-- Perform ETL testing and source-to-target data validation.
-- Write complex SQL queries for data comparison and reconciliation.
-- Develop Python scripts to automate data quality checks.
-- Validate cloud data pipelines involving Azure Data Factory and Databricks.
-- Use PySpark to verify data transformations and large datasets.
-- Perform Snowflake data validation and reconciliation.
-- Execute API, integration, and regression testing.
-- Automate test cases using Pytest and Selenium.
-- Investigate data mismatches, analyze logs, and document defects.
-- Support CI/CD-based test execution and reporting.
-
----
-
-# 🎓 Education
-
-**Bachelor's Degree in Computer Science / Engineering**
-
-S.B. Patil College of Engineering  
-Indapur, Maharashtra, India
-
----
-
-# 📚 Certifications & Learning
-
-- ETL Testing and Data Quality
-- Python Automation with Pytest
-- SQL and Database Testing
-- Azure Data Factory and Databricks
-- Snowflake Data Validation
-- CI/CD and Test Automation
-
----
-
-# 📫 Contact
-
-📧 Email: **saneelgodage0@gmail.com**
-
-📍 Bengaluru, India
-
----
-
-⭐ Thanks for visiting my profile!
+**Bachelor’s degree · Computer Science / Engineering**<br>
+S.B. Patil College of Engineering, Indapur, Maharashtra, India
